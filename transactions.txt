@@ -1,0 +1,10 @@
+deposit 0 -1 130
+withdraw 1 -1 50
+transfer 2 3 615
+deposit 4 -1 200
+transfer 1 0 30
+withdraw 3 -1 60
+deposit 2 -1 120
+transfer 4 1 90
+transfer 2 3 615
+
